@@ -212,7 +212,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "afa8b274-f8be-4e23-8294-7fe05f76441c")
-		(property "Sheetname" "aux"
+		(property "Sheetname" "aux_sheet"
 			(at 25.4 89.4584 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -223,7 +223,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "aux.kicad_sch"
+		(property "Sheetfile" "aux_sheet.kicad_sch"
 			(at 25.4 95.8346 0)
 			(show_name no)
 			(do_not_autoplace no)
